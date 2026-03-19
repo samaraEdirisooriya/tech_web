@@ -1,0 +1,23 @@
+name = "nexthome-api"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# ─── FILL IN BEFORE DEPLOYING ───────────────────────────────
+# account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nexthome-db"
+database_id = "e293178d-b8eb-40be-b506-bb04e9c42af3"  # fill after: wrangler d1 create nexthome-db
+
+[vars]
+ENVIRONMENT = "production"
+# GitHub content editing (optional)
+GITHUB_OWNER = "YOUR_GITHUB_USERNAME"
+GITHUB_REPO  = "YOUR_GITHUB_REPO"
+GITHUB_BRANCH = "main"
+
+# ─── Secrets (set via: wrangler secret put SECRET_NAME) ─────
+# ADMIN_JWT_SECRET  → any random 32+ char string
+# GITHUB_TOKEN      → GitHub personal access token with repo scope

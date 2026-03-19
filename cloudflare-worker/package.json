@@ -1,0 +1,16 @@
+{
+  "name": "nexthome-worker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "db:init:local": "wrangler d1 execute nexthome-db --local --file=schema.sql",
+    "db:init:prod": "wrangler d1 execute nexthome-db --file=schema.sql"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240725.0",
+    "typescript": "^5.5.2",
+    "wrangler": "^3.60.3"
+  }
+}
